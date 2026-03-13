@@ -24,7 +24,7 @@ const FormBuilder = () => {
   const saveForm = async () => {
     try {
     
-      await axios.post("http://localhost:5001/api/forms", { title, fields });
+      await axios.post("https://form-builder-backend-9kbo.onrender.com/api/forms", { title, fields });
       alert("Form Created Successfully!");
     } catch (err) {
       alert("Error saving form");
@@ -86,3 +86,4 @@ const FormBuilder = () => {
 
 
 export default FormBuilder;
+
