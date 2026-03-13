@@ -4,7 +4,6 @@ import axios from "axios";
 const FormBuilder = () => {
   const [title, setTitle] = useState("");
   const [fields, setFields] = useState([]);
-  const [description, setDescription] = useState([])
 
   const addField = (type) => {
     setFields([...fields, { label: "", type, options: [], required: false }]);
@@ -84,5 +83,6 @@ const FormBuilder = () => {
     </div>
   );
 };
+
 
 export default FormBuilder;
